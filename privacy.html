@@ -46,6 +46,7 @@
           <p>RegainControl helps you manage distracting apps using your own focus timers, time schedules, daily usage allowances and launch limits.</p>
           <p>Plans, selected app packages, intentions, check-ins, settings, onboarding choices, focus session records and blocked attempts are stored locally in the app. We do not upload this information to a developer server or send it as advertising-targeting input. Onboarding choices do not create an online profile or account.</p>
           <p>Optional Android usage access supplies foreground app times and launch events for local insights and daily limits. Android may not retain a complete history, so these records can be incomplete. You can decline or revoke usage access through Android settings.</p>
+          <p>When you open Insights, the app saves observed per-app daily usage and launch totals in a local usage archive so they remain available for month and year views after Android drops the underlying events. Older periods may be incomplete; usage is not estimated or extrapolated.</p>
           <p>The app does not request location, contacts, SMS, call-log, account or broad storage permission.</p>
         </section>
         <section id="blocking">
@@ -85,9 +86,9 @@
         <section id="backup">
           <h2>7. Backup, control and deletion</h2>
           <p>You may export plans and preferences using Android's Storage Access Framework document picker. The document provider you choose may transfer the file according to its own policy. Backups can contain selected app names and packages and preferences, so review them before sharing. We do not claim cloud synchronization or backup encryption.</p>
-          <p>A restore replaces saved plans and preferences after validation. Local activity history and active sessions are not restored from a backup.</p>
+          <p>A restore replaces saved plans and preferences after validation. Local activity history, the usage archive and active sessions are not exported in plan and preference backups or restored from them.</p>
           <ul>
-            <li><strong>In-app deletion:</strong> the deletion control in Settings removes RegainControl's plans, preferences and local activity history.</li>
+            <li><strong>In-app deletion:</strong> the deletion control in Settings removes RegainControl's plans, preferences, local activity history and usage archive.</li>
             <li><strong>Clear storage or uninstall:</strong> Android's clear-storage action or uninstall removes app-local data, including SDK-managed on-device caches.</li>
             <li><strong>Exported files:</strong> delete these separately from the document provider or location you chose.</li>
             <li><strong>Other records:</strong> these actions do not delete Google's server-side records. Android system usage history is controlled by Android and is not deleted by RegainControl.</li>
